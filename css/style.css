@@ -483,35 +483,166 @@ tbody tr:hover {
 }
 
 .gallery-section {
-    border-top: 1px solid var(--line);
-    background: var(--cream);
+    overflow: hidden;
+    border-top: 1px solid #252831;
+    background: radial-gradient(circle at 50% 35%, #191d28 0, #0d0f15 48%, #08090d 100%);
+    color: #f5f6fa;
 }
 
-.gallery {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 16px;
-    margin-top: 24px;
-}
-
-.gallery-card {
-    min-height: 170px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 18px;
-    border: 1px solid var(--sage-deep);
-    border-radius: 8px;
-    background: linear-gradient(145deg, #e5eddc, #d3e0c9);
-    color: var(--green-dark);
-    font-size: 0.85rem;
-    font-weight: 700;
-    letter-spacing: 0.06em;
+.gallery-section h2 {
+    margin: 0;
+    color: #d7ff00;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: clamp(2rem, 5vw, 3rem);
     text-align: center;
 }
 
-.gallery-card:nth-child(even) {
-    background: linear-gradient(145deg, #edf1e5, #dce5d2);
+.gallery-description {
+    margin: 8px 0 0;
+    color: #d0d2d9;
+    text-align: center;
+}
+
+.gallery-carousel {
+    display: grid;
+    grid-template-columns: 44px minmax(0, 1fr) 44px;
+    align-items: center;
+    gap: 12px;
+    max-width: 900px;
+    margin: 28px auto 0;
+}
+
+.gallery-stage {
+    position: relative;
+    min-width: 0;
+    height: 380px;
+    overflow: hidden;
+    perspective: 1200px;
+    transform-style: preserve-3d;
+}
+
+.gallery-slide {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: clamp(160px, 23vw, 230px);
+    height: clamp(230px, 32vw, 300px);
+    overflow: hidden;
+    margin: 0;
+    border: 1px solid rgb(255 255 255 / 24%);
+    border-radius: 12px;
+    background: #17191f;
+    box-shadow: 0 18px 38px rgb(0 0 0 / 48%);
+    backface-visibility: hidden;
+    transform: translate(-50%, -50%) translateZ(-350px) scale(0.45);
+    opacity: 0;
+    pointer-events: none;
+    transition: transform 650ms cubic-bezier(0.2, 0.75, 0.25, 1), opacity 650ms ease;
+}
+
+.gallery-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.gallery-slide::after {
+    position: absolute;
+    inset: 45% 0 0;
+    background: linear-gradient(transparent, rgb(0 0 0 / 82%));
+    content: "";
+}
+
+.gallery-slide figcaption {
+    position: absolute;
+    z-index: 1;
+    right: 12px;
+    bottom: 14px;
+    left: 12px;
+    color: var(--white);
+    font-size: 0.95rem;
+    font-weight: 700;
+    text-align: center;
+}
+
+.gallery-slide.is-current {
+    z-index: 3;
+    transform: translate(-50%, -50%) translateX(0) rotateY(0) scale(1);
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.gallery-slide.is-next {
+    z-index: 2;
+    transform: translate(-50%, -50%) translateX(185px) rotateY(-30deg) scale(0.78);
+    opacity: 0.78;
+}
+
+.gallery-slide.is-previous {
+    z-index: 2;
+    transform: translate(-50%, -50%) translateX(-185px) rotateY(30deg) scale(0.78);
+    opacity: 0.78;
+}
+
+.gallery-slide.is-far-next {
+    z-index: 1;
+    transform: translate(-50%, -50%) translateX(315px) rotateY(-38deg) scale(0.62);
+    opacity: 0.38;
+}
+
+.gallery-slide.is-far-previous {
+    z-index: 1;
+    transform: translate(-50%, -50%) translateX(-315px) rotateY(38deg) scale(0.62);
+    opacity: 0.38;
+}
+
+.gallery-control {
+    width: 42px;
+    height: 42px;
+    padding: 0;
+    border: 1px solid rgb(255 255 255 / 35%);
+    border-radius: 50%;
+    background: rgb(255 255 255 / 8%);
+    color: var(--white);
+    cursor: pointer;
+    font-size: 1.15rem;
+    transition: background-color 160ms ease, transform 160ms ease;
+}
+
+.gallery-control:hover {
+    transform: scale(1.08);
+    background: rgb(255 255 255 / 18%);
+}
+
+.gallery-control:focus-visible,
+.gallery-indicators button:focus-visible {
+    outline: 2px solid #d7ff00;
+    outline-offset: 3px;
+}
+
+.gallery-indicators {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 14px;
+}
+
+.gallery-indicators button {
+    width: 9px;
+    height: 9px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: #737681;
+    cursor: pointer;
+    transition: width 180ms ease, border-radius 180ms ease, background-color 180ms ease;
+}
+
+.gallery-indicators button.is-active {
+    width: 24px;
+    border-radius: 8px;
+    background: #d7ff00;
 }
 
 .contact-section {
@@ -633,12 +764,34 @@ footer {
         grid-template-columns: 1fr;
     }
 
-    .gallery {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+    .gallery-carousel {
+        grid-template-columns: 34px minmax(0, 1fr) 34px;
+        gap: 6px;
     }
 
-    .gallery-card {
-        min-height: 140px;
+    .gallery-stage {
+        height: 310px;
+    }
+
+    .gallery-slide {
+        width: clamp(145px, 46vw, 190px);
+        height: 230px;
+    }
+
+    .gallery-slide.is-next {
+        transform: translate(-50%, -50%) translateX(140px) rotateY(-30deg) scale(0.72);
+    }
+
+    .gallery-slide.is-previous {
+        transform: translate(-50%, -50%) translateX(-140px) rotateY(30deg) scale(0.72);
+    }
+
+    .gallery-slide.is-far-next {
+        transform: translate(-50%, -50%) translateX(230px) rotateY(-38deg) scale(0.58);
+    }
+
+    .gallery-slide.is-far-previous {
+        transform: translate(-50%, -50%) translateX(-230px) rotateY(38deg) scale(0.58);
     }
 
     .contact-grid {
@@ -656,8 +809,8 @@ footer {
         width: min(100% - 32px, 360px);
     }
 
-    .gallery {
-        gap: 10px;
+    .gallery-stage {
+        height: 275px;
     }
 
     .produce-carousel {
@@ -678,10 +831,25 @@ footer {
         font-size: 1.5rem;
     }
 
-    .gallery-card {
-        min-height: 120px;
-        padding: 12px;
-        font-size: 0.75rem;
+    .gallery-slide {
+        width: min(52vw, 170px);
+        height: 210px;
+    }
+
+    .gallery-slide.is-next {
+        transform: translate(-50%, -50%) translateX(112px) rotateY(-30deg) scale(0.7);
+    }
+
+    .gallery-slide.is-previous {
+        transform: translate(-50%, -50%) translateX(-112px) rotateY(30deg) scale(0.7);
+    }
+
+    .gallery-slide.is-far-next {
+        transform: translate(-50%, -50%) translateX(185px) rotateY(-38deg) scale(0.55);
+    }
+
+    .gallery-slide.is-far-previous {
+        transform: translate(-50%, -50%) translateX(-185px) rotateY(38deg) scale(0.55);
     }
 
     .footer-inner {
@@ -689,5 +857,12 @@ footer {
         flex-direction: column;
         justify-content: center;
         padding-block: 14px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .gallery-slide,
+        .gallery-indicators button {
+            transition: none;
+        }
     }
 }
