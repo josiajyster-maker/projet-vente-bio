@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Découvrez les fruits et légumes de la Ferme Arbre monde et leurs prix indicatifs.">
+    <title>Fruits et légumes du marché | Ferme Arbre monde</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/produit.js" defer></script>
+</head>
+<body>
+    <div class="page">
+        <header>
+            <div class="container nav">
+                <a class="brand" href="../index.html#home">Ferme Arbre monde</a>
+                <nav aria-label="Navigation principale">
+                    <a href="../index.html#home">Accueil</a>
+                    <a href="#carte" aria-current="page">La carte</a>
+                    <a href="../index.html#galerie">Galerie</a>
+                    <a href="../index.html#contact">Contact</a>
+                </nav>
+            </div>
+        </header>
+
+        <main>
+            <section class="menu-hero" aria-labelledby="page-title">
+                <div class="container">
+                    <h1 id="page-title">Fruits et légumes du marché</h1>
+                    <p>Découvrez nos fruits et légumes et leurs prix indicatifs par kilogramme (Ar).</p>
+                </div>
+            </section>
+
+            <section class="section menu-section" id="carte" aria-label="Fruits et légumes du marché">
+                <div class="container">
+                    <div class="menu-grid">
+                        <article class="menu-card produce-card" aria-labelledby="fruits-title">
+                            <h2 id="fruits-title">Fruits</h2>
+                            <div class="produce-carousel" data-produce-carousel="fruits">
+                                <button class="carousel-arrow" type="button" data-carousel-step="-1" aria-label="Fruit précédent">
+                                    <span aria-hidden="true">&#9664;</span>
+                                </button>
+                                <div class="carousel-view">
+                                    <div class="produce-preview" data-preview="previous" aria-hidden="true"></div>
+                                    <div class="produce-feature" aria-hidden="true">
+                                        <span class="produce-icon" data-current-icon></span>
+                                    </div>
+                                    <div class="produce-preview" data-preview="next" aria-hidden="true"></div>
+                                </div>
+                                <button class="carousel-arrow" type="button" data-carousel-step="1" aria-label="Fruit suivant">
+                                    <span aria-hidden="true">&#9654;</span>
+                                </button>
+                            </div>
+                            <div class="produce-info" aria-live="polite">
+                                <h3 data-current-name></h3>
+                                <p><span>Prix par kg</span><strong data-current-price></strong></p>
+                            </div>
+                            <p class="carousel-position" data-carousel-position></p>
+                        </article>
+
+                        <article class="menu-card produce-card" aria-labelledby="vegetables-title">
+                            <h2 id="vegetables-title">Légumes</h2>
+                            <div class="produce-carousel" data-produce-carousel="vegetables">
+                                <button class="carousel-arrow" type="button" data-carousel-step="-1" aria-label="Légume précédent">
+                                    <span aria-hidden="true">&#9664;</span>
+                                </button>
+                                <div class="carousel-view">
+                                    <div class="produce-preview" data-preview="previous" aria-hidden="true"></div>
+                                    <div class="produce-feature" aria-hidden="true">
+                                        <span class="produce-icon" data-current-icon></span>
+                                    </div>
+                                    <div class="produce-preview" data-preview="next" aria-hidden="true"></div>
+                                </div>
+                                <button class="carousel-arrow" type="button" data-carousel-step="1" aria-label="Légume suivant">
+                                    <span aria-hidden="true">&#9654;</span>
+                                </button>
+                            </div>
+                            <div class="produce-info" aria-live="polite">
+                                <h3 data-current-name></h3>
+                                <p><span>Prix par kg</span><strong data-current-price></strong></p>
+                            </div>
+                            <p class="carousel-position" data-carousel-position></p>
+                        </article>
+                    </div>
+
+                    <aside class="special-order" aria-labelledby="order-title">
+                        <div class="menu-photo" role="img" aria-label="Fruits et légumes frais du marché">
+                            Fruits et légumes frais du marché
+                        </div>
+                        <div>
+                            <h2 id="order-title">Disponibilités du marché</h2>
+                            <p>Les fruits, légumes et leurs prix peuvent varier selon les arrivages. Contactez-nous pour confirmer leur disponibilité.</p>
+                            <a class="button primary" href="../index.html#contact">Nous écrire</a>
+                        </div>
+                    </aside>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div class="container footer-inner">
+                <span>© 2026 Ferme Arbre monde</span>
+                <span>Site local réalisé pour une vente de produits bio</span>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
