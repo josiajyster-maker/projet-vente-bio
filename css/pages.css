@@ -1,0 +1,342 @@
+.page.gallery-page {
+    width: min(100% - 32px, 1200px);
+    margin: 16px auto;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.gallery-page header {
+    position: sticky;
+    background: var(--white);
+    border-bottom-color: var(--line);
+}
+
+.gallery-page .container {
+    width: min(100% - 64px, 1020px);
+}
+
+.gallery-page .nav {
+    min-height: 72px;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    gap: 24px;
+    padding-block: 0;
+}
+
+.gallery-page .brand {
+    color: var(--green-dark);
+    font-size: 1.25rem;
+}
+
+.gallery-page nav {
+    gap: 28px;
+}
+
+.gallery-page nav a {
+    color: var(--ink);
+    font-size: 0.9rem;
+}
+
+.gallery-page nav a[aria-current="page"] {
+    padding: 0;
+    border: 0;
+    color: var(--green);
+}
+
+.gallery-page nav a:hover,
+.gallery-page nav a:focus-visible {
+    color: var(--green);
+}
+
+.gallery-page footer {
+    background: #243b2a;
+    color: #f4f6ef;
+}
+
+.gallery-page .footer-inner {
+    min-height: 58px;
+    font-size: 0.8rem;
+}
+
+.gallery-page-hero,
+.contact-page-hero {
+    padding-block: 36px;
+    background: var(--sage);
+}
+
+.gallery-page-hero h1,
+.contact-page-hero h1 {
+    margin: 0 0 6px;
+    color: var(--green-dark);
+    font-size: clamp(2rem, 4vw, 2.5rem);
+    line-height: 1.2;
+}
+
+.gallery-page-hero p,
+.contact-page-hero p {
+    margin: 0;
+    color: var(--muted);
+}
+
+.gallery-page-section,
+.contact-page-section {
+    padding-block: 48px;
+    background: var(--paper);
+}
+
+.gallery-columns {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: start;
+    gap: 9px;
+}
+
+.gallery-column {
+    display: flex;
+    flex-direction: column;
+}
+
+.gallery-column .gallery-tile + .gallery-tile {
+    margin-top: 53px;
+}
+
+.gallery-column:nth-child(2) .gallery-tile:nth-child(2) {
+    margin-top: 9px;
+}
+
+.gallery-column:nth-child(2) .gallery-tile:nth-child(3),
+.gallery-column:not(:nth-child(2)) .gallery-tile:nth-child(2) {
+    margin-top: 53px;
+}
+
+.gallery-column:not(:nth-child(2)) .gallery-tile:nth-child(3) {
+    margin-top: 9px;
+}
+
+.gallery-tile {
+    position: relative;
+    display: flex;
+    margin: 0;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: var(--sage);
+    box-shadow: 3px 5px 8px rgb(37 57 39 / 16%);
+    transform-origin: center;
+    transition: transform 300ms ease, box-shadow 300ms ease;
+}
+
+.gallery-tile:hover {
+    z-index: 1;
+    box-shadow: 5px 8px 14px rgb(37 57 39 / 24%);
+    transform: scale(1.12);
+}
+
+.gallery-tile img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.gallery-tile-short {
+    height: 136px;
+}
+
+.gallery-tile-tall {
+    height: 180px;
+}
+
+.gallery-tile figcaption {
+    position: absolute;
+    z-index: 1;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    padding: 28px 12px 10px;
+    background: linear-gradient(transparent, rgb(20 39 23 / 78%));
+    color: var(--white);
+    font-size: 0.82rem;
+    font-weight: 700;
+}
+
+.contact-page .contact-layout {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: start;
+    gap: clamp(28px, 5vw, 64px);
+}
+
+.contact-page form {
+    gap: 7px;
+}
+
+.contact-page label {
+    margin-top: 4px;
+}
+
+.contact-page input,
+.contact-page textarea {
+    padding: 10px 12px;
+}
+
+.contact-page textarea {
+    min-height: 140px;
+}
+
+.contact-details {
+    display: grid;
+    gap: 16px;
+}
+
+.contact-card {
+    padding: 20px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: var(--white);
+}
+
+.contact-card h2 {
+    margin-bottom: 10px;
+    font-size: 1.25rem;
+}
+
+.contact-card p,
+.contact-card address {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.92rem;
+    font-style: normal;
+}
+
+.market-hours {
+    display: grid;
+    gap: 8px;
+    margin: 0;
+}
+
+.market-hours div {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    color: var(--muted);
+    font-size: 0.86rem;
+}
+
+.market-hours dt {
+    font-weight: 700;
+}
+
+.market-hours dd {
+    margin: 0;
+    text-align: right;
+}
+
+.contact-map {
+    min-height: 150px;
+    display: grid;
+    place-items: center;
+    padding: 20px;
+    border: 1px solid var(--sage-deep);
+    border-radius: 8px;
+    background:
+        linear-gradient(35deg, transparent 47%, rgb(82 119 72 / 12%) 48% 51%, transparent 52%),
+        linear-gradient(-25deg, transparent 46%, rgb(82 119 72 / 10%) 47% 50%, transparent 51%),
+        var(--sage);
+    text-align: center;
+}
+
+.contact-map p {
+    margin: 0 0 8px;
+    color: var(--green-dark);
+    font-weight: 700;
+}
+
+.contact-map a {
+    color: var(--green-dark);
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+@media (max-width: 760px) {
+    .page.gallery-page {
+        width: 100%;
+        margin: 0;
+    }
+
+    .gallery-page .container {
+        width: min(100% - 40px, 600px);
+    }
+
+    .gallery-page .nav {
+        min-height: 68px;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px 20px;
+        padding-block: 12px;
+    }
+
+    .gallery-page nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px 20px;
+    }
+
+    .contact-page .contact-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 520px) {
+    .gallery-columns {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    .gallery-column .gallery-tile + .gallery-tile {
+        margin-top: 24px;
+    }
+
+    .gallery-column:nth-child(2) .gallery-tile:nth-child(2),
+    .gallery-column:not(:nth-child(2)) .gallery-tile:nth-child(3) {
+        margin-top: 8px;
+    }
+
+    .gallery-column:nth-child(2) .gallery-tile:nth-child(3),
+    .gallery-column:not(:nth-child(2)) .gallery-tile:nth-child(2) {
+        margin-top: 24px;
+    }
+
+    .gallery-tile-short {
+        height: 120px;
+    }
+
+    .gallery-tile-tall {
+        height: 160px;
+    }
+}
+
+@media (max-width: 360px) {
+    .gallery-page .container {
+        width: min(100% - 32px, 360px);
+    }
+
+    .gallery-columns {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-column .gallery-tile + .gallery-tile,
+    .gallery-column:nth-child(2) .gallery-tile:nth-child(2),
+    .gallery-column:nth-child(2) .gallery-tile:nth-child(3),
+    .gallery-column:not(:nth-child(2)) .gallery-tile:nth-child(2),
+    .gallery-column:not(:nth-child(2)) .gallery-tile:nth-child(3) {
+        margin-top: 8px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .gallery-tile {
+        transition: none;
+    }
+}

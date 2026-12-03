@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contactez la Ferme Arbre monde pour vos questions et commandes.">
+    <title>Contact | Ferme Arbre monde</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/pages.css">
+</head>
+<body>
+    <div class="page contact-page">
+        <header>
+            <div class="container nav">
+                <a class="brand" href="../index.html#home">Ferme Arbre monde</a>
+                <nav aria-label="Navigation principale">
+                    <a href="../index.html#home">Accueil</a>
+                    <a href="produit.html">Les produits</a>
+                    <a href="galerie.html">Galerie</a>
+                    <a href="contact.html" aria-current="page">Contact</a>
+                </nav>
+            </div>
+        </header>
+
+        <main>
+            <section class="contact-page-hero" aria-labelledby="contact-title">
+                <div class="container">
+                    <h1 id="contact-title">Contact</h1>
+                    <p>Une question ou une commande ? Écrivez-nous ou passez nous voir.</p>
+                </div>
+            </section>
+
+            <section class="contact-page-section" aria-label="Nous contacter">
+                <div class="container contact-layout">
+                    <form>
+                        <label for="nom">Nom</label>
+                        <input id="nom" name="nom" type="text" autocomplete="name" placeholder="Votre nom" required>
+
+                        <label for="email">E-mail</label>
+                        <input id="email" name="email" type="email" autocomplete="email" placeholder="vous@exemple.com" required>
+
+                        <label for="sujet">Sujet</label>
+                        <input id="sujet" name="sujet" type="text" placeholder="Question, commande..." required>
+
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" placeholder="Votre message" required></textarea>
+
+                        <button class="button primary" type="submit">Envoyer</button>
+                    </form>
+
+                    <aside class="contact-details" aria-label="Coordonnées et horaires">
+                        <section class="contact-card" aria-labelledby="coordinates-title">
+                            <h2 id="coordinates-title">Coordonnées</h2>
+                            <address>Ferme Arbre monde<br>Commune de Mangarano 2<br>Toamasina, Madagascar</address>
+                            <p>Pour toute demande, écrivez-nous via le formulaire.</p>
+                        </section>
+
+                        <section class="contact-card" aria-labelledby="hours-title">
+                            <h2 id="hours-title">Nos marchés</h2>
+                            <dl class="market-hours">
+                                <div><dt>Analakely</dt><dd>Dimanche, 7h30–14h</dd></div>
+                                <div><dt>Itaosy</dt><dd>Mercredi, 13h30–19h30</dd></div>
+                                <div><dt>Mahamasina</dt><dd>Jeudi, 8h–16h</dd></div>
+                                <div><dt>Toamasina, bazar kely</dt><dd>Dimanche, 7h30–14h30</dd></div>
+                            </dl>
+                        </section>
+
+                        <div class="contact-map">
+                            <div>
+                                <p>Mangarano 2 · Toamasina</p>
+                                <a href="https://www.google.com/maps/search/?api=1&amp;query=Mangarano+2%2C+Toamasina" target="_blank" rel="noopener noreferrer">Voir l’itinéraire</a>
+                            </div>
+                        </div>
+                    </aside>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div class="container footer-inner">
+                <span>© 2026 Ferme Arbre monde</span>
+                <span>Site local réalisé pour une vente de produits bio</span>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

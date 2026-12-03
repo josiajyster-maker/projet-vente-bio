@@ -9,7 +9,7 @@ const fruits = [
     { name: "Pastèque", icon: "🍉", price: 4_000, photo: "../img/fruits/pasteque.jpg" },
     { name: "Fraise", icon: "🍓", price: 12_000, photo: "../img/fruits/fraise.jpg" },
     { name: "Citron", icon: "🍋", price: 5_000, photo: "../img/fruits/citron.jpg" },
-    { name: "Noix de coco", icon: "🥥", price: 2_500, photo: "../img/fruits/noix-de-coco.jpg" },
+    { name: "Noix de coco", icon: "🥥", price: 2_500, photo: "../img/fruits/coco.jpg" },
     { name: "Raisin", icon: "🍇", price: 10_000, photo: "../img/fruits/raisin.jpg" }
 ];
 
@@ -22,7 +22,7 @@ const vegetables = [
     { name: "Courgette", icon: "🥒", price: 4_000, photo: "../img/legumes/courgette.jpg" },
     { name: "Aubergine", icon: "🍆", price: 5_000, photo: "../img/legumes/aubergine.jpg" },
     { name: "Chou", icon: "🥬", price: 3_500, photo: "../img/legumes/chou.jpg" },
-    { name: "Haricot vert", icon: "🫛", price: 7_000, photo: "../img/legumes/haricot-vert.jpg" },
+    { name: "Haricot vert", icon: "🫛", price: 7_000, photo: "../img/legumes/haricots-vert.jpg" },
     { name: "Poivron", icon: "🫑", price: 6_000, photo: "../img/legumes/poivron.jpg" },
     { name: "Laitue", icon: "🥬", price: 3_500, photo: "../img/legumes/laitue.jpg" },
     { name: "Concombre", icon: "🥒", price: 4_000, photo: "../img/legumes/concombre.jpg" }
