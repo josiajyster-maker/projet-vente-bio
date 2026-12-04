@@ -7,13 +7,19 @@
     <link rel="stylesheet" href="css/style.css">
     <script src="js/galerie.js" defer></script>
 </head>
-<body>
+<body class="home-page">
     <div class="page">
         <header>
+            <div class="header-topbar">
+                <div class="container">
+                    <span>Agriculture biologique</span>
+                    <span>Ventes sur les marchés</span>
+                </div>
+            </div>
             <div class="container nav">
                 <a class="brand" href="#home">Ferme Arbre monde</a>
                 <nav aria-label="Navigation principale">
-                    <a href="#home">Accueil</a>
+                    <a href="#home" aria-current="page">Accueil</a>
                     <a href="pages/produit.html">Les produits</a>
                     <a href="pages/galerie.html">Galerie</a>
                     <a href="pages/contact.html">Contact</a>
@@ -23,6 +29,7 @@
 
         <main>
             <section class="hero" id="home">
+                <img src="img/firstfond.jpg" alt="fond couché de soleil" class="hero-image">
                 <div class="container hero-inner">
                     <div class="hero-copy">
                         <p class="eyebrow">Agriculture biologique</p>
@@ -32,20 +39,28 @@
                            Ventes sur les marchés
                         </p>
                         <div class="hero-actions">
-                            <a class="button primary" href="pages/produit.html">Voir la carte</a>
-                            <a class="button" href="#">Nous trouver</a>
+                            <a class="button primary" href="pages/produit.html">Voir nos produits</a>
+                            <a class="button" href="#contact">Nous trouver</a>
                         </div>
                     </div>
-                    <img src="img/image1.jpg" alt="vente de produit bio">
                 </div>
             </section>
 
             <section class="section history">
                 <div class="container">
-                    <h2>Notre histoire</h2>
-                    <p class="section-intro">
-                        Cela fait plus de dix ans maintenant que nous prenons soin du sol et cultivons nos légumes avec passion afin de vous les offrir sur nos marchés à Toamasina et à Antananarivo.
-                    </p>
+                    <div class="history-layout">
+                        <img class="history-image" src="img/equipe.jpg" alt="Équipe de la ferme présentant les légumes récoltés" class="img-dessin">
+                        <div class="history-copy">
+                            <h2>Notre histoire</h2>
+                            <p class="section-intro">
+                                Cela fait plus de dix ans maintenant que nous prenons soin du sol et cultivons nos légumes avec passion afin de vous les offrir sur nos marchés à Toamasina et à Antananarivo.
+                            </p>
+                            <div class="history-highlight">
+                                <strong>10+</strong>
+                                <span>années à prendre soin du sol et cultiver nos légumes</span>
+                            </div>
+                        </div>
+                    </div>
                     <div class="history-cards">
                         <article class="history-card">
                             <h3>Nos vlogs</h3>
@@ -71,37 +86,41 @@
                 <div class="container">
                     <h2>Les points de vente</h2>
                     <p class="section-intro">Chaque jour de la semaine, un marché près de chez vous! </p>
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>Lieu</th>
-                                <th>Jour</th>
-                                <th>Horaires</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>Analakely</td>
-                                <td>Dimanche</td>
-                                <td>7:30 - 14:00</td>
-                            </tr>
-                            <tr>
-                                <td>Itaosy</td>
-                                <td>Mercredi</td>
-                                <td>13:30 - 19:30</td>
-                            </tr>
-                            <tr>
-                                <td>Mahamasina</td>
-                                <td>Jeudi</td>
-                                <td>8:00 - 16:00</td>
-                            </tr>
-                            <tr>
-                                <td>Toamasina, bazar kely</td>
-                                <td>Dimanche</td>
-                                <td>7:30 - 14:30</td>
-                            </tr>
-                        </tbody>
-                    </table>
+                    <div class="market-table-wrap">
+                       <div>
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Lieu</th>
+                                    <th>Jour</th>
+                                    <th>Horaires</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Analakely</td>
+                                    <td>Dimanche</td>
+                                    <td>7:30 - 14:00</td>
+                                </tr>
+                                <tr>
+                                    <td>Itaosy</td>
+                                    <td>Mercredi</td>
+                                    <td>13:30 - 19:30</td>
+                                </tr>
+                                <tr>
+                                    <td>Mahamasina</td>
+                                    <td>Jeudi</td>
+                                    <td>8:00 - 16:00</td>
+                                </tr>
+                                <tr>
+                                    <td>Toamasina, bazar kely</td>
+                                    <td>Dimanche</td>
+                                    <td>7:30 - 14:30</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    </div>
                 </div>
             </section>
 
