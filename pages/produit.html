@@ -6,7 +6,6 @@
     <meta name="description" content="Découvrez les fruits et légumes de la Ferme Arbre monde et leurs prix indicatifs.">
     <title>Fruits et légumes du marché | Ferme Arbre monde</title>
     <link rel="stylesheet" href="../css/style.css">
-    <script src="../js/produit.js" defer></script>
 </head>
 <body>
     <div class="page">
@@ -30,55 +29,40 @@
                 </div>
             </section>
 
-            <section class="section menu-section" id="carte" aria-label="Fruits et légumes du marché">
+            <section class="menu-section" id="produits" aria-label="Fruits et légumes du marché">
                 <div class="container">
                     <div class="menu-grid">
-                        <article class="menu-card produce-card" aria-labelledby="fruits-title">
-                            <h2 id="fruits-title">Fruits</h2>
-                            <div class="produce-carousel" data-produce-carousel="fruits">
-                                <button class="carousel-arrow" type="button" data-carousel-step="-1" aria-label="Fruit précédent">
-                                    <span aria-hidden="true">&#9664;</span>
-                                </button>
-                                <div class="carousel-view">
-                                    <div class="produce-preview" data-preview="previous" aria-hidden="true"></div>
-                                    <div class="produce-feature" aria-hidden="true">
-                                        <span class="produce-icon" data-current-icon></span>
-                                    </div>
-                                    <div class="produce-preview" data-preview="next" aria-hidden="true"></div>
-                                </div>
-                                <button class="carousel-arrow" type="button" data-carousel-step="1" aria-label="Fruit suivant">
-                                    <span aria-hidden="true">&#9654;</span>
-                                </button>
-                            </div>
-                            <div class="produce-info" aria-live="polite">
-                                <h3 data-current-name></h3>
-                                <p><span>Prix par kg</span><strong data-current-price></strong></p>
-                            </div>
-                            <p class="carousel-position" data-carousel-position></p>
+                        <article class="menu-card">
+                            <h2>Fruits</h2>
+                            <ul class="menu-list">
+                                <li><span>Mangue</span><strong>5 000 Ar</strong></li>
+                                <li><span>Banane</span><strong>3 500 Ar</strong></li>
+                                <li><span>Litchi</span><strong>8 000 Ar</strong></li>
+                                <li><span>Ananas</span><strong>5 000 Ar</strong></li>
+                                <li><span>Papaye</span><strong>4 000 Ar</strong></li>
+                            </ul>
                         </article>
 
-                        <article class="menu-card produce-card" aria-labelledby="vegetables-title">
-                            <h2 id="vegetables-title">Légumes</h2>
-                            <div class="produce-carousel" data-produce-carousel="vegetables">
-                                <button class="carousel-arrow" type="button" data-carousel-step="-1" aria-label="Légume précédent">
-                                    <span aria-hidden="true">&#9664;</span>
-                                </button>
-                                <div class="carousel-view">
-                                    <div class="produce-preview" data-preview="previous" aria-hidden="true"></div>
-                                    <div class="produce-feature" aria-hidden="true">
-                                        <span class="produce-icon" data-current-icon></span>
-                                    </div>
-                                    <div class="produce-preview" data-preview="next" aria-hidden="true"></div>
-                                </div>
-                                <button class="carousel-arrow" type="button" data-carousel-step="1" aria-label="Légume suivant">
-                                    <span aria-hidden="true">&#9654;</span>
-                                </button>
-                            </div>
-                            <div class="produce-info" aria-live="polite">
-                                <h3 data-current-name></h3>
-                                <p><span>Prix par kg</span><strong data-current-price></strong></p>
-                            </div>
-                            <p class="carousel-position" data-carousel-position></p>
+                        <article class="menu-card">
+                            <h2>Légumes</h2>
+                            <ul class="menu-list">
+                                <li><span>Pommes de terre</span><strong>5 000 Ar</strong></li>
+                                <li><span>Carotte</span><strong>4 000 Ar</strong></li>
+                                <li><span>Tomate</span><strong>4 500 Ar</strong></li>
+                                <li><span>Brocoli</span><strong>6 000 Ar</strong></li>
+                                <li><span>Chou</span><strong>3 500 Ar</strong></li>
+                            </ul>
+                        </article>
+
+                        <article class="menu-card">
+                            <h2>Nouvelle catégorie</h2>
+                            <ul class="menu-list">
+                                <li><span>Nom du produit 1</span><strong>Prix au kg</strong></li>
+                                <li><span>Nom du produit 2</span><strong>Prix au kg</strong></li>
+                                <li><span>Nom du produit 3</span><strong>Prix au kg</strong></li>
+                                <li><span>Nom du produit 4</span><strong>Prix au kg</strong></li>
+                                <li><span>Nom du produit 5</span><strong>Prix au kg</strong></li>
+                            </ul>
                         </article>
                     </div>
 
