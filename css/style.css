@@ -583,6 +583,28 @@ footer {
     font-size: 0.8rem;
 }
 
+body.reveal-ready .js-reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 600ms ease, transform 600ms ease;
+    transition-delay: var(--reveal-delay, 0ms);
+}
+
+body.reveal-ready .js-reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+
+    body.reveal-ready .js-reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
+
 @media (max-width: 760px) {
     .page { width: 100%; margin: 0; }
     .container { width: min(100% - 32px, 600px); }
